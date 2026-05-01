@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Trained models — tracked individually, pool checkpoints excluded
+models/selfplay_pool/gen_*.zip
+models/selfplay_best_pre_reveal.zip
+
+# Logs
+logs/
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
